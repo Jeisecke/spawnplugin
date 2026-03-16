@@ -1,0 +1,19 @@
+name: SpawnP
+version: 1.0
+main: de.jakob.spawnp.SpawnP
+api-version: 1.21.11
+
+commands:
+  spawn:
+    description: Teleport zum Spawn
+  setspawn:
+    description: Setzt den Spawn
+
+permissions:
+  spawnp.spawn:
+    default: true
+  spawnp.spawnset:
+    default: op
+  spawnp.nocooldown:
+    default: op
+
